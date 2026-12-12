@@ -77,7 +77,7 @@ luxe-and-co/
 
 ## 🌐 Live Demo
 
-Coming soon!
+luxe-and-co-ecommerce-9tcx.vercel.app
 
 ## 👩‍💻 Author
 
