@@ -113,8 +113,8 @@ Developed with creativity and attention to detail.
 <img width="1898" height="461" alt="Luxe-and-co-1" src="https://github.com/user-attachments/assets/3f0cf09b-70ed-4e17-a1f5-b8bd148918a0" />
 
 ### Mobile View
-
 ![Mobile View] 
+
 <img width="533" height="800" alt="Luxe-and-co-mobile-7" src="https://github.com/user-attachments/assets/9e7da228-3689-4fd3-b667-d159712d07d9" />
 <img width="536" height="804" alt="Luxe-and-co-mobile-6" src="https://github.com/user-attachments/assets/9f823e42-0f87-4f50-9250-08074374182b" />
 <img width="535" height="796" alt="Luxe-and-co-mobile-5" src="https://github.com/user-attachments/assets/7838e32c-8351-4307-9450-b13c045a6a56" />
