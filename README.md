@@ -79,6 +79,8 @@ luxe-and-co/
 
 luxe-and-co-ecommerce-9tcx.vercel.app
 
+Explore the live e-commerce website and experience its product browsing, product details, shopping cart, and checkout interface.
+
 ## 👩‍💻 Author
 
 **Tiya Arora**
